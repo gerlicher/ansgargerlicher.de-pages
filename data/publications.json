@@ -1,7 +1,7 @@
 {
   "source": "https://www.zotero.org/gerlicher/library",
   "api": "https://api.zotero.org/users/1360235/items/top",
-  "fetched": "2026-12-09T16:35:11.240Z",
+  "fetched": "2026-12-09T17:11:04.481Z",
   "style": "apa",
   "locale": "en-US",
   "publications": [
@@ -21,6 +21,71 @@
       "publisher": "Verein Deutscher Ingenieure e.V",
       "publicationType": "Peer-reviewed conference paper",
       "status": "Published",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "confirmed",
+            "scope": "series",
+            "venue": "VDI-Berichte",
+            "coverage": "2016–2026 (latest continuous coverage)",
+            "metrics": [
+              {
+                "label": "CiteScore",
+                "value": 0.2,
+                "year": 2025
+              },
+              {
+                "label": "SJR",
+                "value": 0.116,
+                "year": 2025
+              }
+            ],
+            "note": "The source is indexed; indexing of this individual publication has not been separately verified.",
+            "sources": [
+              {
+                "label": "Scopus source details",
+                "url": "https://www.scopus.com/sourceid/40487"
+              },
+              {
+                "label": "ELIV 2026 proceedings",
+                "url": "https://www.inlibra.com/de/document/view/detail/uuid/6a259f88-1733-360d-aafd-1b78e4afad7f"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "ELIV / VDI-Berichte",
+            "metrics": [],
+            "note": "No matching venue was found in Google Scholar Metrics. This does not rule out individual papers being discoverable in Google Scholar.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=ELIV"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "ELIV — Electronics in Vehicles",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=ELIV&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "10.51202/9783181024751",
@@ -43,6 +108,89 @@
       "publisher": "IEEE",
       "publicationType": "Peer-reviewed conference paper",
       "status": "Published",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "confirmed",
+            "scope": "conference",
+            "venue": "IEEE Intelligent Vehicles Symposium, Proceedings",
+            "coverage": "2002–2026 (latest continuous coverage)",
+            "metrics": [
+              {
+                "label": "CiteScore",
+                "value": 1.6,
+                "year": 2025
+              },
+              {
+                "label": "SJR",
+                "value": 0.406,
+                "year": 2025
+              }
+            ],
+            "note": "The source is indexed; indexing of this individual publication has not been separately verified.",
+            "sources": [
+              {
+                "label": "Scopus source details",
+                "url": "https://www.scopus.com/sourceid/21101239184"
+              },
+              {
+                "label": "IEEE paper",
+                "url": "https://ieeexplore.ieee.org/document/11624091"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "confirmed",
+            "scope": "conference",
+            "venue": "IEEE Intelligent Vehicles Symposium",
+            "metrics": [
+              {
+                "label": "h5-index",
+                "value": 55,
+                "year": 2025
+              },
+              {
+                "label": "h5-median",
+                "value": 81,
+                "year": 2025
+              }
+            ],
+            "period": "2020–2024",
+            "note": "Google Scholar Metrics 2025 edition. These citation metrics describe the conference or series, not this individual paper.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics",
+                "url": "https://scholar.google.com/citations?hl=en&view_op=list_hcore&venue=BXKrKfEyuD0J.2025"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "confirmed",
+            "scope": "conference",
+            "venue": "Intelligent Vehicles Conference (IEEE-IV)",
+            "edition": "ICORE 2026",
+            "metrics": [
+              {
+                "label": "Rank",
+                "value": "B",
+                "year": 2026
+              }
+            ],
+            "note": "Conference-level classification in ICORE 2026.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=Intelligent+Vehicles&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "10.1109/IV66570.2026.11624091",
@@ -66,6 +214,59 @@
       "publicationType": "Peer-reviewed short paper",
       "status": "Published",
       "proceedingsUrl": "https://ddi2026.org/wp-content/uploads/2026/10/DDI2026-Book-of-Abstracts.pdf",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "unconfirmed",
+            "scope": "publication",
+            "venue": "DDI 2026 — Book of Abstracts",
+            "metrics": [],
+            "note": "No matching source was found for Driver Distraction and Inattention. Scopus inclusion of this short paper has not been verified.",
+            "sources": [
+              {
+                "label": "Scopus Sources",
+                "url": "https://www.scopus.com/sources.uri"
+              },
+              {
+                "label": "Proceedings",
+                "url": "https://ddi2026.org/wp-content/uploads/2026/10/DDI2026-Book-of-Abstracts.pdf"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "Driver Distraction and Inattention (DDI)",
+            "metrics": [],
+            "note": "No matching venue was found in Google Scholar Metrics. This does not rule out individual papers being discoverable in Google Scholar.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=Driver+Distraction"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "Driver Distraction and Inattention (DDI)",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=Driver+Distraction&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "",
@@ -88,6 +289,81 @@
       "publisher": "Elsevier B.V.",
       "publicationType": "Peer-reviewed conference proceedings paper",
       "status": "Published",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "confirmed",
+            "scope": "proceedings",
+            "venue": "Procedia Computer Science",
+            "coverage": "2010–2026",
+            "metrics": [
+              {
+                "label": "CiteScore",
+                "value": 3.9,
+                "year": 2025
+              },
+              {
+                "label": "SJR",
+                "value": 0.426,
+                "year": 2025
+              }
+            ],
+            "note": "The source is indexed; indexing of this individual publication has not been separately verified.",
+            "sources": [
+              {
+                "label": "Scopus source details",
+                "url": "https://www.scopus.com/sourceid/19700182801"
+              },
+              {
+                "label": "Publisher / DOI",
+                "url": "https://doi.org/10.1016/j.procs.2026.10.281"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "KES / Procedia Computer Science",
+            "metrics": [],
+            "note": "No matching KES conference or Procedia Computer Science listing was found. The similarly named International Journal of Knowledge-Based and Intelligent Engineering Systems is a different publication.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=Knowledge-Based"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "confirmed",
+            "scope": "conference",
+            "venue": "International Conference on Knowledge-Based and Intelligent Information and Engineering Systems (KES)",
+            "edition": "ICORE 2026",
+            "metrics": [
+              {
+                "label": "Rank",
+                "value": "B",
+                "year": 2026
+              }
+            ],
+            "note": "Conference-level classification in ICORE 2026.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=Knowledge+Based+and+Intelligent&by=all&source=ICORE2026&sort=atitle&page=1"
+              },
+              {
+                "label": "Conference attribution by the author",
+                "url": "https://www.linkedin.com/posts/teresa-mary-kutzner-518863209_kes2026-firstpaper-phd-activity-7508065943512723457-PNFf"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "10.1016/j.procs.2026.10.281",
@@ -109,6 +385,59 @@
       "publisher": "",
       "publicationType": "Symposium contribution",
       "status": "",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "unconfirmed",
+            "scope": "publication",
+            "venue": "VIMS 2026 symposium",
+            "metrics": [],
+            "note": "No matching source was found for Visually Induced Motion Sensations. No Scopus record was verified for this symposium contribution.",
+            "sources": [
+              {
+                "label": "Scopus Sources",
+                "url": "https://www.scopus.com/sources.uri"
+              },
+              {
+                "label": "Symposium and abstract booklet",
+                "url": "https://www.vims2026.org/"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "Visually Induced Motion Sensations (VIMS)",
+            "metrics": [],
+            "note": "No matching venue was found in Google Scholar Metrics. This does not rule out individual papers being discoverable in Google Scholar.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=Visually+Induced"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "Visually Induced Motion Sensations (VIMS)",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=Visually+Induced&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "",
@@ -131,6 +460,59 @@
       "publisher": "",
       "publicationType": "Conference paper",
       "status": "",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "unconfirmed",
+            "scope": "publication",
+            "venue": "SCAP 2026",
+            "metrics": [],
+            "note": "The item has no verified proceedings DOI. The author page still links to the SCAP 2024 volume; no indexing is inferred for SCAP 2026.",
+            "sources": [
+              {
+                "label": "Scopus Sources",
+                "url": "https://www.scopus.com/sources.uri"
+              },
+              {
+                "label": "SCAP author information",
+                "url": "https://scap-stuttgart.de/for-authors/"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "Stuttgart Conference on Automotive Production (SCAP)",
+            "metrics": [],
+            "note": "No matching venue was found in Google Scholar Metrics. This does not rule out individual papers being discoverable in Google Scholar.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=Automotive+Production"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "Stuttgart Conference on Automotive Production (SCAP)",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=Automotive+Production&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "",
@@ -157,6 +539,71 @@
       "publisher": "Springer",
       "publicationType": "Conference paper",
       "status": "Presented",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "This entry is recorded as Presented. Conference metrics do not change its publication status.",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "unconfirmed",
+            "scope": "publication",
+            "venue": "HCI International 2026 — Late Breaking Papers",
+            "metrics": [],
+            "note": "The organizer lists Late Breaking Papers in LNCS and submission of the series for Scopus indexing. The exact volume and this item’s Scopus record are not yet verified.",
+            "sources": [
+              {
+                "label": "Scopus Sources",
+                "url": "https://www.scopus.com/sources.uri"
+              },
+              {
+                "label": "HCII 2026 proceedings and indexing policy",
+                "url": "https://2026.hci.international/proceedings.html"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "confirmed",
+            "scope": "conference",
+            "venue": "HCI International",
+            "metrics": [
+              {
+                "label": "h5-index",
+                "value": 45,
+                "year": 2025
+              },
+              {
+                "label": "h5-median",
+                "value": 64,
+                "year": 2025
+              }
+            ],
+            "period": "2020–2024",
+            "note": "Metric for the HCI International conference as a whole (2025 edition, articles from 2020–2024). It is not a separate h5-index for Late Breaking Papers or evidence that this item is already published.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics",
+                "url": "https://scholar.google.com/citations?hl=en&view_op=list_hcore&venue=v05i1s2aH5wJ.2025"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "HCI International",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=HCI+International&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "",
@@ -183,6 +630,109 @@
       "publisher": "Springer Nature Switzerland",
       "publicationType": "Peer-reviewed proceedings paper",
       "status": "Published",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "The proceedings were first published online in October 2026; the publisher’s copyright year is 2027.",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "confirmed",
+            "scope": "series",
+            "venue": "Lecture Notes in Networks and Systems",
+            "coverage": "2016–2027",
+            "metrics": [
+              {
+                "label": "CiteScore",
+                "value": 1.2,
+                "year": 2025
+              },
+              {
+                "label": "SJR",
+                "value": 0.165,
+                "year": 2025
+              }
+            ],
+            "note": "The source is indexed; indexing of this individual publication has not been separately verified.",
+            "sources": [
+              {
+                "label": "Scopus source details",
+                "url": "https://www.scopus.com/sourceid/21100901469"
+              },
+              {
+                "label": "ICICT 2026 proceedings, volume 5",
+                "url": "https://link.springer.com/book/10.1007/978-3-032-34564-6"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "confirmed",
+            "scope": "conference",
+            "venue": "International Congress on Information and Communication Technology (ICICT)",
+            "metrics": [
+              {
+                "label": "h5-index",
+                "value": 22,
+                "year": 2025
+              },
+              {
+                "label": "h5-median",
+                "value": 27,
+                "year": 2025
+              }
+            ],
+            "period": "2020–2024",
+            "note": "Google Scholar Metrics 2025 edition. These citation metrics describe the conference or series, not this individual paper.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics",
+                "url": "https://scholar.google.com/citations?hl=en&view_op=list_hcore&venue=Ke_ZWKVuo-gJ.2025"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "confirmed",
+            "scope": "series",
+            "venue": "Lecture Notes in Networks and Systems",
+            "metrics": [
+              {
+                "label": "h5-index",
+                "value": 40,
+                "year": 2025
+              },
+              {
+                "label": "h5-median",
+                "value": 50,
+                "year": 2025
+              }
+            ],
+            "period": "2020–2024",
+            "note": "Google Scholar Metrics 2025 edition. These citation metrics describe the conference or series, not this individual paper.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics",
+                "url": "https://scholar.google.com/citations?hl=en&view_op=list_hcore&venue=oa1KmGYnsv0J.2025"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "International Congress on Information and Communication Technology (ICICT)",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=Information+and+Communication+Technology&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "10.1007/978-3-032-34564-6_28",
@@ -205,6 +755,59 @@
       "publisher": "Springer Nature Switzerland",
       "publicationType": "Peer-reviewed proceedings paper",
       "status": "Published",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "unconfirmed",
+            "scope": "publication",
+            "venue": "AAATE 2025 — Technology for Inclusion and Participation for All",
+            "metrics": [],
+            "note": "No matching source was found for the 2025 Springer proceedings. Indexing of older AAATE volumes from other publishers is not transferred to this volume.",
+            "sources": [
+              {
+                "label": "Scopus Sources",
+                "url": "https://www.scopus.com/sources.uri"
+              },
+              {
+                "label": "Springer proceedings, Part I",
+                "url": "https://link.springer.com/book/10.1007/978-3-032-01628-7"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "Association for the Advancement of Assistive Technology in Europe (AAATE)",
+            "metrics": [],
+            "note": "No matching venue was found in Google Scholar Metrics. This does not rule out individual papers being discoverable in Google Scholar.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=Advancement+of+Assistive+Technology"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "Association for the Advancement of Assistive Technology in Europe (AAATE)",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=AAATE&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "10.1007/978-3-032-01628-7_6",
@@ -227,6 +830,58 @@
       "publisher": "Springer Vieweg",
       "publicationType": "Edited book",
       "status": "Published",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "unconfirmed",
+            "scope": "publication",
+            "venue": "ARENA2036",
+            "metrics": [],
+            "note": "No matching ARENA2036 source was found in Scopus Sources. Inclusion of this individual book or chapter has not been verified; absence from the serial-source list is not proof of exclusion.",
+            "sources": [
+              {
+                "label": "Scopus Sources",
+                "url": "https://www.scopus.com/sources.uri"
+              },
+              {
+                "label": "Springer series",
+                "url": "https://link.springer.com/series/16199"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "ARENA2036 / FlexCAR",
+            "metrics": [],
+            "note": "No matching venue was found in Google Scholar Metrics. This does not rule out individual papers being discoverable in Google Scholar.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=ARENA2036"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-applicable",
+            "scope": "book",
+            "venue": "FlexCAR",
+            "metrics": [],
+            "note": "ICORE conference ranks do not apply to this edited book.",
+            "sources": [
+              {
+                "label": "Publisher: edited book",
+                "url": "https://link.springer.com/book/10.1007/978-3-662-69750-4"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "978-3-662-69749-8",
       "eisbn": "978-3-662-69750-4",
       "doi": "10.1007/978-3-662-69750-4",
@@ -250,6 +905,63 @@
       "publisher": "Springer Nature Switzerland",
       "publicationType": "Peer-reviewed proceedings paper",
       "status": "Published",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "unconfirmed",
+            "scope": "publication",
+            "venue": "ARENA2036",
+            "metrics": [],
+            "note": "No matching ARENA2036 source was found in Scopus Sources. Inclusion of this individual book or chapter has not been verified; absence from the serial-source list is not proof of exclusion.",
+            "sources": [
+              {
+                "label": "Scopus Sources",
+                "url": "https://www.scopus.com/sources.uri"
+              },
+              {
+                "label": "Springer series",
+                "url": "https://link.springer.com/series/16199"
+              },
+              {
+                "label": "SCAP 2024 proceedings",
+                "url": "https://link.springer.com/book/10.1007/978-3-031-88831-1"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "SCAP / ARENA2036",
+            "metrics": [],
+            "note": "No matching venue was found in Google Scholar Metrics. This does not rule out individual papers being discoverable in Google Scholar.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=Automotive+Production"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "Stuttgart Conference on Automotive Production (SCAP)",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=Automotive+Production&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "10.1007/978-3-031-88831-1_19",
@@ -271,6 +983,71 @@
       "publisher": "AHFE International",
       "publicationType": "Peer-reviewed conference paper",
       "status": "Published",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "confirmed",
+            "scope": "series",
+            "venue": "Applied Human Factors and Ergonomics International",
+            "coverage": "2021–2026",
+            "metrics": [
+              {
+                "label": "CiteScore",
+                "value": 0.6,
+                "year": 2025
+              },
+              {
+                "label": "SJR",
+                "value": 0.138,
+                "year": 2025
+              }
+            ],
+            "note": "The source is indexed; indexing of this individual publication has not been separately verified.",
+            "sources": [
+              {
+                "label": "Scopus source details",
+                "url": "https://www.scopus.com/sourceid/21101393102"
+              },
+              {
+                "label": "AHFE Hawaii proceedings / paper",
+                "url": "https://openaccess.cms-conferences.org/publications/book/978-1-964867-75-5/article/978-1-964867-75-5_94"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "AHFE Hawaii — Human Factors in Design, Engineering, and Computing",
+            "metrics": [],
+            "note": "No matching listing was found for the Hawaii event. The h5-index of the main International Conference on Applied Human Factors and Ergonomics is not transferred to this distinct event.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=Human+Factors+in+Design"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "AHFE Hawaii — Human Factors in Design, Engineering, and Computing",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=Applied+Human+Factors&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "10.54941/ahfe1006906",
@@ -296,6 +1073,63 @@
       "publisher": "Springer Nature Switzerland",
       "publicationType": "Peer-reviewed proceedings paper",
       "status": "Published",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "unconfirmed",
+            "scope": "publication",
+            "venue": "ARENA2036",
+            "metrics": [],
+            "note": "No matching ARENA2036 source was found in Scopus Sources. Inclusion of this individual book or chapter has not been verified; absence from the serial-source list is not proof of exclusion.",
+            "sources": [
+              {
+                "label": "Scopus Sources",
+                "url": "https://www.scopus.com/sources.uri"
+              },
+              {
+                "label": "Springer series",
+                "url": "https://link.springer.com/series/16199"
+              },
+              {
+                "label": "SCAP 2024 proceedings",
+                "url": "https://link.springer.com/book/10.1007/978-3-031-88831-1"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "SCAP / ARENA2036",
+            "metrics": [],
+            "note": "No matching venue was found in Google Scholar Metrics. This does not rule out individual papers being discoverable in Google Scholar.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=Automotive+Production"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "Stuttgart Conference on Automotive Production (SCAP)",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=Automotive+Production&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "awards": [
         {
           "title": "Best Paper Award",
@@ -324,6 +1158,59 @@
       "publisher": "COVESA",
       "publicationType": "Conference presentation",
       "status": "Presented",
+      "indexing": {
+        "checkedOn": "2026-12-09",
+        "note": "",
+        "assessments": [
+          {
+            "system": "scopus",
+            "status": "unconfirmed",
+            "scope": "publication",
+            "venue": "COVESA All Member Meeting",
+            "metrics": [],
+            "note": "No matching source or indexed proceedings record was verified for this conference presentation.",
+            "sources": [
+              {
+                "label": "Scopus Sources",
+                "url": "https://www.scopus.com/sources.uri"
+              },
+              {
+                "label": "Presentation",
+                "url": "https://cloud.mi.hdm-stuttgart.de/index.php/s/kspgCdbJRdpgLQf"
+              }
+            ]
+          },
+          {
+            "system": "scholar",
+            "status": "not-found",
+            "scope": "venue",
+            "venue": "COVESA All Member Meeting",
+            "metrics": [],
+            "note": "No matching venue was found in Google Scholar Metrics. This does not rule out individual papers being discoverable in Google Scholar.",
+            "sources": [
+              {
+                "label": "Google Scholar Metrics search",
+                "url": "https://scholar.google.com/citations?view_op=search_venues&hl=en&vq=COVESA"
+              }
+            ]
+          },
+          {
+            "system": "icore",
+            "status": "not-found",
+            "scope": "conference",
+            "venue": "COVESA All Member Meeting",
+            "edition": "ICORE 2026",
+            "metrics": [],
+            "note": "No matching conference was found in ICORE 2026; no A*, A or B classification is claimed.",
+            "sources": [
+              {
+                "label": "ICORE 2026 search",
+                "url": "https://portal.core.edu.au/conf-ranks/?search=COVESA&by=all&source=ICORE2026&sort=atitle&page=1"
+              }
+            ]
+          }
+        ]
+      },
       "isbn": "",
       "eisbn": "",
       "doi": "",
