@@ -1,7 +1,7 @@
 {
   "source": "https://www.zotero.org/gerlicher/library",
   "api": "https://api.zotero.org/users/1360235/items/top",
-  "fetched": "2026-12-09T16:27:07.949Z",
+  "fetched": "2026-12-09T16:35:11.240Z",
   "style": "apa",
   "locale": "en-US",
   "publications": [
@@ -65,10 +65,11 @@
       "publisher": "",
       "publicationType": "Peer-reviewed short paper",
       "status": "Published",
+      "proceedingsUrl": "https://ddi2026.org/wp-content/uploads/2026/10/DDI2026-Book-of-Abstracts.pdf",
       "isbn": "",
       "eisbn": "",
       "doi": "",
-      "url": "https://ddi2026.org/proceedings/presentations/",
+      "url": "https://ddi2026.org/wp-content/uploads/2026/10/DDI2026-Book-of-Abstracts.pdf",
       "bibliography": "<div class=\"csl-bib-body\">\n  <div class=\"csl-entry\">Mötsch, I., Sevcenko, N., &amp; Gerlicher, A. (2026). <i>Layout-dependent effects of visual information quantities in in-vehicle information systems</i>. 10th International Conference on Driver Distraction and Inattention (DDI2026). <a href=\"https://ddi2026.org/wp-content/uploads/2026/10/DDI2026-Book-of-Abstracts.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">https://ddi2026.org/wp-content/uploads/2026/10/DDI2026-Book-of-Abstracts.pdf</a></div>\n</div>"
     },
     {
