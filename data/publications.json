@@ -1,7 +1,7 @@
 {
   "source": "https://www.zotero.org/gerlicher/library",
   "api": "https://api.zotero.org/users/1360235/items/top",
-  "fetched": "2026-12-03T16:13:57.278Z",
+  "fetched": "2026-12-09T16:27:07.949Z",
   "style": "apa",
   "locale": "en-US",
   "publications": [
@@ -48,6 +48,28 @@
       "doi": "10.1109/IV66570.2026.11624091",
       "url": "https://ieeexplore.ieee.org/document/11624091",
       "bibliography": "<div class=\"csl-bib-body\">\n  <div class=\"csl-entry\">Kraus, A., Gerlicher, A. R. S., &amp; Hackenbeck, C. (2026). An OpenXR-Based Interface for Real-Time Sensor Integration in Intelligent Vehicles. <i>2026 IEEE Intelligent Vehicles Symposium (IV)</i>, 415–422. <a href=\"https://doi.org/10.1109/IV66570.2026.11624091\" target=\"_blank\" rel=\"noopener noreferrer\">https://doi.org/10.1109/IV66570.2026.11624091</a></div>\n</div>"
+    },
+    {
+      "key": "I8KIV3BM",
+      "version": 156,
+      "itemType": "conferencePaper",
+      "title": "Layout-dependent effects of visual information quantities in in-vehicle information systems",
+      "date": "2026",
+      "year": "2026",
+      "creators": [
+        "Isabel Mötsch",
+        "Natalia Sevcenko",
+        "Ansgar Gerlicher"
+      ],
+      "publicationTitle": "10th International Conference on Driver Distraction and Inattention (DDI2026)",
+      "publisher": "",
+      "publicationType": "Peer-reviewed short paper",
+      "status": "Published",
+      "isbn": "",
+      "eisbn": "",
+      "doi": "",
+      "url": "https://ddi2026.org/proceedings/presentations/",
+      "bibliography": "<div class=\"csl-bib-body\">\n  <div class=\"csl-entry\">Mötsch, I., Sevcenko, N., &amp; Gerlicher, A. (2026). <i>Layout-dependent effects of visual information quantities in in-vehicle information systems</i>. 10th International Conference on Driver Distraction and Inattention (DDI2026). <a href=\"https://ddi2026.org/wp-content/uploads/2026/10/DDI2026-Book-of-Abstracts.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">https://ddi2026.org/wp-content/uploads/2026/10/DDI2026-Book-of-Abstracts.pdf</a></div>\n</div>"
     },
     {
       "key": "TGL879FT",
@@ -139,28 +161,6 @@
       "doi": "",
       "url": "https://2026.hci.international/proceedings.html",
       "bibliography": "<div class=\"csl-bib-body\">\n  <div class=\"csl-entry\">Vlasov, A., Springer, J.-J., Cabanis, M., Dolbaum, M., Seitz, D., Walker, Z., &amp; Gerlicher, A. (2026). <i>From Self-Control to Social Control: Reducing Screen Time Through Shared Limits</i>. <i>Lecture Notes in Computer Science</i>. HCI International 2026 - Late Breaking Papers. <a href=\"https://2026.hci.international/proceedings.html\" target=\"_blank\" rel=\"noopener noreferrer\">https://2026.hci.international/proceedings.html</a></div>\n</div>"
-    },
-    {
-      "key": "I8KIV3BM",
-      "version": 133,
-      "itemType": "conferencePaper",
-      "title": "Layout-dependent effects of visual information quantities in in-vehicle information systems",
-      "date": "2026",
-      "year": "2026",
-      "creators": [
-        "Isabel Mötsch",
-        "Natalia Sevcenko",
-        "Ansgar Gerlicher"
-      ],
-      "publicationTitle": "10th International Conference on Driver Distraction and Inattention (DDI2026)",
-      "publisher": "",
-      "publicationType": "Peer-reviewed short paper",
-      "status": "Presented",
-      "isbn": "",
-      "eisbn": "",
-      "doi": "",
-      "url": "https://ddi2026.org/proceedings/presentations/",
-      "bibliography": "<div class=\"csl-bib-body\">\n  <div class=\"csl-entry\">Mötsch, I., Sevcenko, N., &amp; Gerlicher, A. (2026). <i>Layout-dependent effects of visual information quantities in in-vehicle information systems</i>. 10th International Conference on Driver Distraction and Inattention (DDI2026). <a href=\"https://ddi2026.org/proceedings/presentations/\" target=\"_blank\" rel=\"noopener noreferrer\">https://ddi2026.org/proceedings/presentations/</a></div>\n</div>"
     },
     {
       "key": "U9AMRCQG",
